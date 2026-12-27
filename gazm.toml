@@ -1,7 +1,7 @@
 [vars]
 OUT_DIR = "roms"
 TMP_DIR = "tmp"
-REF_ROMS_DIR = "orig/roms"
+REF_ROMS_DIR = "orig/all_roms"
 
 [[targets]]
 name = "robotron"
@@ -12,21 +12,21 @@ metadata = "robotron.meta"
 cpu = "Cpu6809"
 
 bin-references = [
-    { file = "orig/roms/01", addr = 0x0000 },
-    { file = "orig/roms/02", addr = 0x1000 },
-    { file = "orig/roms/03", addr = 0x2000 },
-    { file = "orig/roms/04", addr = 0x3000 },
-    { file = "orig/roms/05", addr = 0x4000 },
-    { file = "orig/roms/06", addr = 0x5000 },
-    { file = "orig/roms/07", addr = 0x6000 },
-    { file = "orig/roms/08", addr = 0x7000 },
-    { file = "orig/roms/09", addr = 0x8000 },
-    { file = "orig/roms/10", addr = 0xd000 },
-    { file = "orig/roms/11", addr = 0xe000 },
-    { file = "orig/roms/12", addr = 0xf000 },
+    { file = "orig/all_roms/robotron.sb1", addr = 0x0000 },
+    { file = "orig/all_roms/robotron.sb2", addr = 0x1000 },
+    { file = "orig/all_roms/robotron.sb3", addr = 0x2000 },
+    { file = "orig/all_roms/robotron.sb4", addr = 0x3000 },
+    { file = "orig/all_roms/robotron.sb5", addr = 0x4000 },
+    { file = "orig/all_roms/robotron.sb6", addr = 0x5000 },
+    { file = "orig/all_roms/robotron.sb7", addr = 0x6000 },
+    { file = "orig/all_roms/robotron.sb8", addr = 0x7000 },
+    { file = "orig/all_roms/robotron.sb9", addr = 0x8000 },
+    { file = "orig/all_roms/robotron.sba", addr = 0xd000 },
+    { file = "orig/all_roms/robotron.sbb", addr = 0xe000 },
+    { file = "orig/all_roms/robotron.sbc", addr = 0xf000 },
 ]
 
-[checksums]
+[targets.checksums]
 rom_1 = { addr = 0x0000, size = 0x1000, sha1 = "f6d60e26c209c1df2cc01ac07ad5559daa1b7118" }
 rom_2 = { addr = 0x1000, size = 0x1000, sha1 = "4d6e82bc29f49100f7751ccfc6a9ff35695b84b3" }
 rom_3 = { addr = 0x2000, size = 0x1000, sha1 = "06a8c8dd0b4726eb7f0bb0e89c8533931d75fc1c" }
